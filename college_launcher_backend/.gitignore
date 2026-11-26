@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+!.env.example
+
+# Logs
+logs/
+*.log
+error.log
+access.log
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+mongod.log
+/data/db
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+
+# Temporary / debug files
+tmp/
+temp/
+*.tmp
+temp*.js
+_test_*.js
+test_*.js
+_check_*.js
+*.txt
+*.md.bak
+recover.txt
+syntax-errors.txt
+profile.md
+
+# Uploads
+uploads/
+public/uploads/
+
+# AI assistant / editor config (local only)
+.mcp.json
+.windsurfrules
+CLAUDE.md
+AGENT.md
+
+# Cursor / Windsurf
+.cursorrules
+
+# DB seed data
+src/database/seeders/seed-data.json
+src/database/seeders/*.local.json
+
+# Secrets / credentials
+secrets/
+credentials.json
+service-account*.json
+
+# Legacy debug/archive scripts (not used at runtime)
+scripts/archive/
+scripts/run_audit.js

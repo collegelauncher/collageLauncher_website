@@ -1,0 +1,33 @@
+# Archives & backups
+*.zip
+*.tar.gz
+
+# Dependencies & build outputs
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# AI assistant / editor config
+.mcp.json
+.windsurfrules
+AGENT.md
+CLAUDE.md
+.cursorrules

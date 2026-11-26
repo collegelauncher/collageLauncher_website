@@ -1,0 +1,1 @@
+export const PageHeader = ({ title, description, breadcrumbs }: any) => <div className='bg-[#0b3658] text-white py-12 px-4'><div className='max-w-7xl mx-auto'><h1 className='text-3xl font-bold'>{title}</h1><p className='mt-2 text-indigo-100'>{description}</p></div></div>;

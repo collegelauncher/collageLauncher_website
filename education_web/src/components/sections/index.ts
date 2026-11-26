@@ -1,0 +1,12 @@
+export { BlogPreview } from "./BlogPreview";
+export { Categories } from "./Categories";
+export { Colleges } from "./Colleges";
+export { Courses } from "./Courses";
+export { Experience } from "./Experience";
+export { FAQ } from "./FAQ";
+export { Features } from "./Features";
+export { Hero } from "./Hero";
+export { Packages } from "./Packages";
+export { Partners } from "./Partners";
+export { QuickLinks } from "./QuickLinks";
+export { WhyChooseUs } from "./WhyChooseUs";
